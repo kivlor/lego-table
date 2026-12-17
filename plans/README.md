@@ -1,0 +1,65 @@
+# Build notes
+
+All dimensions are in millimetres. The [cut list](cut-list.csv) gives rectangular blanks before shaping. Match the variant name to the layout below. Each layout covers one table.
+
+## Shared top
+
+| Feature | Dimension |
+|---|---:|
+| Overall width × length × height | 852 × 806 × 585 |
+| Pine thickness | 18 |
+| Two plate bays | 290 × 770 each |
+| Six baseplates including studs | 287 × 255 × 5 each |
+| Deck top above floor | 580 |
+| Inside well | 200 × 770 × 156 |
+| Well floor top / underside above floor | 429 / 411 |
+
+The width combines two 290 decks, a 200 well and four 18 walls. The ends add 36 to the 770 run. The rectangular well holds 24.024 litres to the rim. The well is the only storage compartment. There is no lid or raised collar.
+
+Check the actual baseplates before cutting. Join three across the seams with bricks to establish the right spacing. The plates sit loose. A brick attached near a corner gives a grip for lifting them out.
+
+## Bases and cuts
+
+### L legs
+
+[Two-panel layout](l-legs.svg) · [Extra-stock layout](l-legs-extra-stock.svg)
+
+Both pieces of each leg stand 411 high. A 150 face and 90 return form a 150 × 108 corner. The four 174 aprons finish level with the bottom of the well. Leave 590 between the returns at the seating sides. On the second panel, the strips and three 4 mm saw cuts use the full 600 width. Check the usable width before choosing this layout.
+
+### Solid ends
+
+[Panel layout](solid-ends.svg) · [Foot template](solid-ends-template.svg)
+
+Start with two 852 × 585 panels. Mark the lower edge 185 from each end. Each transition rises 50 over 70 using two tangent R37 arcs. Join the shoulders with a 342 horizontal line to leave a 482 wide opening. Flip the template for the second shoulder.
+
+### Hairpins
+
+[Narrow-panel layout](hairpin.svg) · [Two large panels](hairpin-large-panels.svg) · [Shoulder template](hairpin-template.svg)
+
+Keep the 852 end aprons straight. Shape only the 770 player sides. Start 167 from each end of the blank. The two 70 transitions leave a 296 centre flat. The apron depth changes from 185 at the ends to 135 in the middle.
+
+Each of the four [Taskmaster 400 × 12 mm steel hairpins](https://www.bunnings.com.au/taskmaster-400-x-12mm-black-steel-hairpin-2-leg_p0226629) mounts beneath a 154 square pad. Two 144 high webs bridge from each pad to the underside of the deck. This puts the mounting face 400 above the floor.
+
+The 400 height and 12 rod diameter follow the listing. The plate, holes, bends and splay are estimates from product photos. Use the actual hardware as the drilling template. The timber is undrilled in the model.
+
+### Wide legs
+
+[Panel layout](wide-legs.svg) · [Top view and end elevations](plan-and-elevations.svg)
+
+The original flat legs are 150 wide and 450 high. Fit a 236 × 39 strip below each end apron to close the well. The dashed collar in the elevation is a future lid option, excluded from the models and cut list.
+
+## CAD checks
+
+The [comparison](../models/side-by-side.sc) uses A for L legs, B for solid ends and C for hairpins. Change `ComparisonGap` to adjust their spacing. The separate Wide Legs model is the earlier flat-leg option. Changing `WellWidth` or `WellDepth` requires revisiting the cutting layout. On solid ends, `FootLift`, `FootWidth` and `FootRun` control the lower opening.
+
+| SolidCraft file | Closed solids | Overlaps | Unchecked |
+|---|---:|---:|---:|
+| [L legs](../models/l-legs.sc) | 39 | 0 | 0 |
+| [Solid ends](../models/solid-ends.sc) | 27 | 0 | 0 |
+| [Hairpin](../models/hairpin.sc) | 39 | 0 | 0 |
+| [Side by side](../models/side-by-side.sc) | 105 | 0 | 0 |
+| [Wide legs](../models/wide-legs.sc) | 37 | 0 | 0 |
+
+The well rebuilt at 166 deep and returned to 156. The solid-end foot cutouts rebuilt at 40 high and returned to 50. All 39 L-leg bodies matched the comparison in bounding dimensions and volume.
+
+These are geometric checks. Confirm physical plate fit, joint strength, fastening details, stability and seated comfort before use.

@@ -1,0 +1,36 @@
+Variant,Part,Qty,Length_mm,Width_mm,Thickness_mm
+Wide legs,end apron,2,852,135,18
+Wide legs,leg,4,450,150,18
+Wide legs,backer,4,210,100,18
+Wide legs,brace,4,120,120,18
+Wide legs,well floor,1,770,200,18
+Wide legs,well wall,2,770,174,18
+Wide legs,side rail,2,770,50,18
+Wide legs,deck,2,770,290,18
+Wide legs,cleat,8,120,18,18
+Wide legs,well end,2,236,39,18
+Solid ends,panel,2,852,585,18
+Solid ends,brace,4,120,120,18
+Solid ends,well floor,1,770,200,18
+Solid ends,well wall,2,770,174,18
+Solid ends,side rail,2,770,50,18
+Solid ends,deck,2,770,290,18
+Solid ends,cleat,8,120,18,18
+L legs,end apron,2,852,174,18
+L legs,leg,4,411,150,18
+L legs,return,4,411,90,18
+L legs,backer,4,210,100,18
+L legs,brace,4,120,120,18
+L legs,well floor,1,770,200,18
+L legs,well wall,2,770,174,18
+L legs,side rail,2,770,174,18
+L legs,deck,2,770,290,18
+L legs,cleat,8,120,18,18
+Hairpin,end apron,2,852,185,18
+Hairpin,mounting pad,4,154,154,18
+Hairpin,web,8,154,144,18
+Hairpin,well floor,1,770,200,18
+Hairpin,well wall,2,770,174,18
+Hairpin,side apron,2,770,185,18
+Hairpin,deck,2,770,290,18
+Hairpin,cleat,8,120,18,18

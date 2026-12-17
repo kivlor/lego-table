@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="297mm" height="210mm" viewBox="0 0 297 210">
+<title>Hairpin apron shoulder • full-size template</title>
+<desc>Print on A4 landscape at actual size. The black curve rises 50 mm over 70 mm, formed by two tangent arcs of 37 mm radius.</desc>
+<style>
+text{font-size:4px;font-family:Helvetica,Arial,sans-serif; fill:#243d41}
+.head{font-weight:bold;font-size:7px}
+.sm{font-size:3.4px}
+.shade{fill:#f2f1ec}
+.rule{fill:none;stroke:#527679;stroke-width:.25}
+.dash{stroke-dasharray:1.5 1}
+</style><rect width="297" height="210" fill="white"/>
+<text class="head" x="17" y="21">Hairpin • 770 mm sides only</text>
+<text x="280" y="20" text-anchor="end">A4 landscape   /   1:1   /   mm</text>
+<text x="17" y="32">Print at actual size. Confirm the 100 mm bar below. Mark each board from both ends before joining the centre line.</text>
+<path d="M17 43H280" class="rule"/>
+<path d="M205 128 A37 37 0 0 0 240 103 A37 37 0 0 1 275 78 H282V128Z" class="shade"/>
+<path d="M38 128H205 A37 37 0 0 0 240 103 A37 37 0 0 1 275 78 H282" fill="none" stroke="black" stroke-width=".36"/>
+<path class="rule dash" d="M38 93V138 M205 65V135 M275 65V78 M205 128H282 M192 78H275"/>
+<path class="rule" d="M205 63H275 M205 61V65 M275 61V65 M193 78V128 M191 78H195 M191 128H195"/>
+<text x="240" y="59" text-anchor="middle">70 mm run</text>
+<text transform="translate(190 103) rotate(-90)" text-anchor="middle">50 mm rise</text>
+<text x="22" y="75">Leave both 852 mm end aprons straight.</text>
+<text x="22" y="81" class="sm">Use this template only on the two player sides.</text>
+<text x="40" y="94">770 side apron</text>
+<text x="40" y="100" class="sm">Use this mark for a board fitted between end aprons.</text>
+<text x="101" y="124">Bottom edge of the 185 mm blank</text>
+<text x="252" y="119" class="sm">Waste</text>
+<text x="240" y="73" text-anchor="middle" class="sm">Two R37 arcs</text>
+<path class="rule" d="M38 136H205 M38 134V138 M205 134V138"/>
+<text x="121.5" y="141" text-anchor="middle" class="sm">167 mm from side apron end</text>
+<text x="112.5" y="154" text-anchor="middle" class="sm"></text>
+<text x="17" y="169">Flip the template for the opposite corner. The flat centre on each side is 296 mm long.</text>
+<path d="M20 185H120 M20 182V188 M120 182V188" stroke="black" stroke-width=".32"/>
+<text x="70" y="192" text-anchor="middle">100 mm scale check</text>
+<text x="280" y="187" text-anchor="end">Centre depth   /   135 mm</text>
+</svg>
