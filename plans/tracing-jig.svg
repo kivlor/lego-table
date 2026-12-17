@@ -1,0 +1,52 @@
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" xmlns="http://www.w3.org/2000/svg" width="1100" height="640" viewBox="0 0 1100 640">
+<title>Reversible tracing jig — pin positions viewed from above</title>
+<desc>Use the outer hole for the panel or the inner hole for the apron. Fit two more pins along the bottom. Trace the orange edge, then flip and refit for the other corner.</desc>
+<style>
+text {font: 18px Helvetica,Arial,sans-serif;fill:#203e40}
+.title {font-weight:bold;font-size:23px}
+.note {font-size:16px}
+.lead {stroke:#315d60;stroke-width:1.6;fill:none}
+</style>
+<defs>
+  <g id="pin">
+    <circle r="7" fill="#203e40" stroke="#fff" stroke-width=".6"/>
+    <circle r="4" fill="#f9fbf5"/>
+  </g>
+  <g id="guide">
+    <path fill-rule="evenodd" fill="#89cfc4" stroke="#23585b" stroke-width=".7"
+      d="M-12 6L-6 12H154L166 0H185A37 37 0 0 0 220 -25A37 37 0 0 1 255 -50H275V-68L269 -74H227L177 -26H-6L-12 -20Z
+      M49 -16H128A9 9 0 0 1 128 2H49A9 9 0 0 1 49 -16Z
+      M-8.2 -14a4.2 4.2 0 1 0 8.4 0a4.2 4.2 0 1 0 -8.4 0
+      M9.8 -14a4.2 4.2 0 1 0 8.4 0a4.2 4.2 0 1 0 -8.4 0"/>
+    <path d="M185 0A37 37 0 0 0 220 -25A37 37 0 0 1 255 -50H275" fill="none" stroke="#c6471d" stroke-width="2.5"/>
+    <path d="M275 -50H315" stroke="#c6471d" stroke-dasharray="4 3" stroke-width="1"/>
+    <use xlink:href="#pin" x="36" y="4"/><use xlink:href="#pin" x="146" y="4"/>
+  </g>
+</defs>
+<rect width="1100" height="640" fill="#faf9f5"/>
+<text x="34" y="41" class="title">Solid ends</text>
+<text x="34" y="71">185 mm</text>
+<path d="M244 30H1063V251H244Z" fill="#f6dfb8"/>
+<text x="280" y="76">852 × 585 panel</text>
+<g transform="translate(244 251) scale(2.5)">
+  <use xlink:href="#guide"/><use xlink:href="#pin" x="-4" y="-14"/>
+</g>
+<text x="34" y="196">Outer hole</text>
+<path class="lead" d="M34 216H214"/>
+<text x="432" y="311" text-anchor="middle">Both bottom pins</text>
+<path class="lead" d="M334 282V305H351M609 282V305H513"/>
+<text x="935" y="231" text-anchor="middle">Trace orange edge</text>
+<path class="lead" d="M840 212H795L784 200"/>
+<path d="M32 331H1065" stroke="#c2c9c2"/>
+<text x="34" y="373" class="title">Hairpin sides</text>
+<text x="34" y="403">167 mm</text>
+<path d="M289 360H1063V581H289Z" fill="#f6dfb8"/>
+<text x="325" y="406">770 × 185 apron</text>
+<g transform="translate(244 581) scale(2.5)">
+  <use xlink:href="#guide"/><use xlink:href="#pin" x="14" y="-14"/>
+</g>
+<text x="34" y="506">Inner hole</text>
+<path class="lead" d="M34 523H250L262 535"/>
+<text x="935" y="561" text-anchor="middle">Trace orange edge</text>
+<path class="lead" d="M840 542H795L784 530"/>
+</svg>

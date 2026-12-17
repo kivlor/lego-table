@@ -31,6 +31,8 @@ The separate **Wide Legs** tab uses flat boards and shallow side rails. The L-le
 
 ## Before cutting
 
+One [3D-printable tracing jig](exports/tracing-jig.stl) marks the curves on both the solid ends and the hairpin side aprons. The guide and three pins fit together on a 250 × 250 mm bed. See [print settings and pin positions](plans/README.md#reversible-tracing-jig).
+
 1. Bridge three plates with bricks and measure the row. The design allows two 1 mm seams and 1.5 mm at each end in a 770 mm bay.
 2. Check the chair fit. With a 320 mm seat, the clear height at the centre of the seating edge is 91 mm for L legs, 215 mm for solid ends and 130 mm for hairpins.
 3. Pick the corresponding rows in the [cut list](plans/cut-list.csv). The layouts allow 4 mm per saw cut. Print the [solid-end foot](plans/solid-ends-template.svg) or [hairpin shoulder](plans/hairpin-template.svg) at actual size and measure the 100 mm scale bar.

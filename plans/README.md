@@ -50,6 +50,26 @@ The 400 height and 12 rod diameter follow the listing. The plate, holes, bends a
 
 The original flat legs are 150 wide and 450 high. Fit a 236 × 39 strip below each end apron to close the well. The dashed collar in the elevation is a future lid option, excluded from the models and cut list.
 
+## Reversible tracing jig
+
+[Print-ready STL](../exports/tracing-jig.stl) · [SolidCraft model](../models/tracing-jig.sc) · [STEP](../exports/tracing-jig.step)
+
+Print the STL once at **100% in mm**. Keep the diagonal layout. The guide and all three pins occupy 223.1 × 223.2 mm on a 250 × 250 mm bed. The guide lies flat and the pins print with their wide heads on the bed. Suggested starting settings are PLA, 0.2 mm layers, three walls, 20% infill and no supports.
+
+![Two bottom pins locate the guide. The outer end hole sets the panel offset and the inner hole sets the apron offset.](tracing-jig.svg)
+
+1. Remove any first-layer lip from the tracing edge and pin holes. Check that the 8 mm pins slip through the 8.4 mm holes from either face. The stems should extend 10 mm below the guide.
+2. Lay the uncut board flat with its bottom edge towards you. Insert both bottom pins from above. Put the third pin in the **outer hole for solid ends** or the **inner hole for hairpin sides**. Leave the other hole empty.
+3. Seat the pins against the bottom and end of the board. Hold the plate flat and trace the orange edge with a sharp pencil, including the 20 mm straight section. Check the first mark against the dimensions below before cutting.
+4. Remove the pins, turn the guide over left to right, and refit them from above in the same holes. Trace the other end on the same face of the board. Use a straightedge to connect the two short flats, parallel to the bottom.
+
+| Blank | Curve starts from each end | Flat starts from each end | Full centre flat |
+|---|---:|---:|---:|
+| Solid end, 852 × 585 | 185 | 255 | 342 |
+| Hairpin side, 770 × 185 | 167 | 237 | 296 |
+
+Both curves rise 50 over 70 with two tangent R37 arcs. Leave the 852 mm hairpin end aprons straight. This is a pencil guide. Remove it before cutting.
+
 ## CAD checks
 
 The [comparison](../models/side-by-side.sc) uses A for L legs, B for solid ends and C for hairpins. Change `ComparisonGap` to adjust their spacing. The separate Wide Legs model is the earlier flat-leg option. Changing `WellWidth` or `WellDepth` requires revisiting the cutting layout. On solid ends, `FootLift`, `FootWidth` and `FootRun` control the lower opening.

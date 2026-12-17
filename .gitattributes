@@ -1,5 +1,6 @@
 *.sc binary
 *.step binary
+*.stl binary
 *.png binary
 *.svg text eol=lf
 *.csv text eol=lf
