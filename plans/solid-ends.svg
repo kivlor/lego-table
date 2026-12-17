@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1240" height="1421" viewBox="0 0 1240 1421"><rect width="1240" height="1421" fill="#faf9f5"/><style>text{font:17px Helvetica,Arial,sans-serif;fill:#213c3e}.t{font-weight:bold;font-size:22px}.d{font-size:32px;font-weight:bold}.b{font-size:14px;font-weight:500}</style>
+<svg xmlns="http://www.w3.org/2000/svg" width="1240" height="1250" viewBox="0 0 1240 1250"><rect width="1240" height="1250" fill="#faf9f5"/><style>text{font:17px Helvetica,Arial,sans-serif;fill:#213c3e}.t{font-weight:bold;font-size:22px}.d{font-size:32px;font-weight:bold}.b{font-size:14px;font-weight:500}</style>
 <text x="52" y="56" class="d" text-anchor="start">Solid ends   /   24 L</text>
 <text x="1185" y="54" class="" text-anchor="end">18 mm panels    /    4 mm per cut    /    All sizes in mm</text>
 <text x="54" y="108" class="t" text-anchor="start">1    /    Pine    ·    1800 × 600</text>
@@ -32,17 +32,19 @@
 <text x="54" y="521" class="" text-anchor="start">Cut two 770 lengths first. Use the remaining 252 × 600 for small parts. Orange strips are 120 × 18 cleats. Grey areas are spare.</text>
 <text x="54" y="581" class="t" text-anchor="start">2    /    1800 × 600</text>
 <rect x="54" y="600" width="1080" height="360" fill="#e9ebea" stroke="#516566" stroke-width=".85"/>
-<text x="54" y="1021" class="t" text-anchor="start">3    /    1200 × 405</text>
-<rect x="54" y="1040" width="720" height="243" fill="#e9ebea" stroke="#516566" stroke-width=".85"/>
 <rect x="54" y="600" width="511.2" height="351" fill="#f3d39d" stroke="#516566" stroke-width=".85"/>
 <text x="309.6" y="780.5" class="b" text-anchor="middle">Solid end   852 × 585</text>
 <rect x="567.6" y="600" width="511.2" height="351" fill="#f3d39d" stroke="#516566" stroke-width=".85"/>
 <text x="823.1999999999999" y="780.5" class="b" text-anchor="middle">Solid end   852 × 585</text>
+<text x="54" y="1021" class="t">DAR pine   /   1800 × 64 × 19</text>
+<rect x="54" y="1040" width="1080" height="38.4" fill="#e9ebea" stroke="#516566" stroke-width=".85"/>
 <rect x="54" y="1040" width="462" height="30" fill="#f3d39d" stroke="#516566" stroke-width=".85"/>
 <text x="285" y="1060" class="b" text-anchor="middle">Side rail   770 × 50</text>
-<rect x="54" y="1072.4" width="462" height="30" fill="#f3d39d" stroke="#516566" stroke-width=".85"/>
-<text x="285" y="1092.4" class="b" text-anchor="middle">Side rail   770 × 50</text>
-<text x="54" y="1330" class="t" text-anchor="start">Cutting notes</text>
-<text x="54" y="1368" class="" text-anchor="start">Four brace blanks   120 × 120. Panel 3 may be omitted if you have both side rails in suitable offcuts.</text>
-<text x="54" y="1398">Mark the 50 mm bottom cutout on both solid panels using the foot template. Leave 185 mm at each end.</text>
+<rect x="518.4" y="1040" width="462" height="30" fill="#f3d39d" stroke="#516566" stroke-width=".85"/>
+<text x="749.4" y="1060" class="b" text-anchor="middle">Side rail   770 × 50</text>
+<text x="1058.4" y="1064" class="b" text-anchor="middle">252 spare</text>
+<text x="54" y="1113">Crosscut two 770 lengths. Rip each to 50 wide and plane to 18 thick to match the panels.</text>
+<text x="54" y="1168" class="t">Cutting notes</text>
+<text x="54" y="1200">Cut four 120 × 120 brace blanks and eight 120 × 18 cleats from the first panel.</text>
+<text x="54" y="1227">Mark the 50 mm bottom cutout on both solid panels using the foot template. Leave 185 mm at each end.</text>
 </svg>

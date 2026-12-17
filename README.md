@@ -12,11 +12,11 @@ Two players build on opposite sides of a shared **24-litre brick well**. Each si
 |:---:|:---:|:---:|
 | [![Pine L legs with full-depth aprons](renders/l-legs.png)](renders/l-legs.png) | [![Solid pine ends with curved foot openings](renders/solid-ends.png)](renders/solid-ends.png) | [![Black steel hairpins and a curved seating apron](renders/hairpin.png)](renders/hairpin.png) |
 | Full-depth aprons hide the sides of the well. | A curved cutout leaves two feet on each panel. | The two seating aprons curve up for knee room. |
-| **A$138** | **A$167** | **A$166.92** |
+| **A$138** | **A$150.85** | **A$166.92** |
 | [SolidCraft](models/l-legs.sc) · [STEP](exports/l-legs.step) | [SolidCraft](models/solid-ends.sc) · [STEP](exports/solid-ends.step) | [SolidCraft](models/hairpin.sc) · [STEP](exports/hairpin.step) |
 | [Underside](renders/l-legs-underside.png) · [Cut layout](plans/l-legs.svg) | [Underside](renders/solid-ends-underside.png) · [Cut layout](plans/solid-ends.svg) | [Underside](renders/hairpin-underside.png) · [Cut layout](plans/hairpin.svg) |
 
-Prices cover whole pine panels and the hairpin legs where required. They assume the baseplates and fixings are on hand. See [pricing and allowances](PRICING.md) for the dated estimates and extra-stock options.
+Prices cover whole pine panels, dressed pine for the solid-end rails and steel legs for the hairpin table. They assume the baseplates and fixings are on hand. See [pricing and allowances](PRICING.md) for the dated estimates and extra-stock options.
 
 <details>
 <summary>Original Wide Legs model · A$127</summary>

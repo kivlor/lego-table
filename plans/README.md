@@ -28,9 +28,11 @@ Both pieces of each leg stand 411 high. A 150 face and 90 return form a 150 × 1
 
 ### Solid ends
 
-[Panel layout](solid-ends.svg) · [Foot template](solid-ends-template.svg)
+[Panel and rail layout](solid-ends.svg) · [Foot template](solid-ends-template.svg)
 
 Start with two 852 × 585 panels. Mark the lower edge 185 from each end. Each transition rises 50 over 70 using two tangent R37 arcs. Join the shoulders with a 342 horizontal line to leave a 482 wide opening. Flip the template for the second shoulder.
+
+For both side rails, use one 1800 × 64 × 19 length of dressed pine. Crosscut two 770 lengths, leaving 252 after two 4 mm cuts before any end trimming. Rip each to 50 wide and plane the thickness to 18 to match the panels. Keep the finished rails at 770 × 50 × 18 so both plate bays stay 290 wide and the outer faces sit flush with the ends.
 
 ### Hairpins
 
