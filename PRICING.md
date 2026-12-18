@@ -1,4 +1,4 @@
-# LEGO table • 24 L well • Bunnings shopping list
+# LEGO table • Bunnings shopping list
 
 Australian dollars, 18 December 2026. Choose one row for one table. Prices cover whole panels and lengths of timber. The baseplates and fixings are already on hand. Finish, consumables, delivery, tools and any later lid are excluded. Check local stock and pricing before travelling.
 
@@ -7,7 +7,10 @@ Australian dollars, 18 December 2026. Choose one row for one table. Prices cover
 | [Wide legs (flat)](plans/wide-legs.svg) | 1 | 2 | — | — | $127 | **$127.00** |
 | [L legs with full aprons](plans/l-legs.svg) | 2 | — | — | — | $138 | **$138.00** |
 | [Solid end panels](plans/solid-ends.svg) | 2 | — | 1 | — | $150.85 | **$150.85** |
+| [Solid ends Kmart, square](plans/solid-ends-kmart.svg) | 2 | — | 1 | — | $150.85 | **$150.85** |
 | [Hairpins with two shaped sides](plans/hairpin.svg) | 1 | 2 | — | 4 | $127 | **$166.92** |
+
+For the Kmart version, add two [five-packs of baseplates](https://www.kmart.com.au/product/5-pack-base-plates-42883760/) at $16 each if buying new. That brings the total to **$182.85** with four spare plates.
 
 ## Bunnings Australia products
 

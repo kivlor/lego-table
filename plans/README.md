@@ -2,7 +2,9 @@
 
 All dimensions are in millimetres. The [cut list](cut-list.csv) gives rectangular blanks before shaping. Match the variant name to the layout below. Each layout covers one table.
 
-## Shared top
+## Original top
+
+For square plates, use the [Kmart solid ends](#kmart-solid-ends) dimensions below.
 
 | Feature | Dimension |
 |---|---:|
@@ -33,6 +35,18 @@ Both pieces of each leg stand 411 high. A 150 face and 90 return form a 150 × 1
 Start with two 852 × 585 panels. Mark the lower edge 185 from each end. Each transition rises 50 over 70 using two tangent R37 arcs. Join the shoulders with a 342 horizontal line to leave a 482 wide opening. Flip the template for the second shoulder.
 
 For both side rails, use one 1800 × 64 × 19 length of dressed pine. Crosscut two 770 lengths, leaving 252 after two 4 mm cuts before any end trimming. Rip each to 50 wide and plane the thickness to 18 to match the panels. Keep the finished rails at 770 × 50 × 18 so both plate bays stay 290 wide and the outer faces sit flush with the ends.
+
+### Kmart solid ends
+
+[SolidCraft model](../models/solid-ends-kmart.sc) · [Panel and rail layout](solid-ends-kmart.svg) · [Tracing jig](#reversible-tracing-jig)
+
+Use the **Solid ends Kmart** rows in the cut list. Cut two 806 × 585 ends, two 770 × 258 decks and one 770 × 218 well floor. All other timber blanks match the original solid ends. The 218 × 770 × 156 well holds 26.2 litres to the rim. Use the outer jig hole 185 from each end and join the two curves with a **296 mm flat**.
+
+The top measures 806 × 806. In SolidCraft, `WellWidth` follows `Depth - 2 * Bay - 4 * Stock` to keep the top square.
+
+The model uses six 255 × 255 plates with a 6 mm recess. Set the deck tops 579 above the floor. Each 258 × 770 bay allows 1.5 on each edge and 1 between plates. [Kmart SKU 42883760](https://www.kmart.com.au/product/5-pack-base-plates-42883760/) lists 255 × 256 × 6. If yours measure 256 across, orient that edge across the 258 deck for 1 mm clearance per side. Keep the 255 edge along the row.
+
+Test three plates joined with bricks before cutting. Measure the height including studs and change `PlateHeight` in SolidCraft if needed. The deck and its supports move with it. Colours in the render are illustrative.
 
 ### Hairpins
 
@@ -66,6 +80,7 @@ Print the STL once at **100% in mm**. Keep the diagonal layout. The guide and al
 | Blank | Curve starts from each end | Flat starts from each end | Full centre flat |
 |---|---:|---:|---:|
 | Solid end, 852 × 585 | 185 | 255 | 342 |
+| Kmart solid end, 806 × 585 | 185 | 255 | 296 |
 | Hairpin side, 770 × 185 | 167 | 237 | 296 |
 
 Both curves rise 50 over 70 with two tangent R37 arcs. Leave the 852 mm hairpin end aprons straight. This is a pencil guide. Remove it before cutting.
@@ -78,6 +93,7 @@ The [comparison](../models/side-by-side.sc) uses A for L legs, B for solid ends 
 |---|---:|---:|---:|
 | [L legs](../models/l-legs.sc) | 39 | 0 | 0 |
 | [Solid ends](../models/solid-ends.sc) | 27 | 0 | 0 |
+| [Kmart solid ends](../models/solid-ends-kmart.sc) | 27 | 0 | 0 |
 | [Hairpin](../models/hairpin.sc) | 39 | 0 | 0 |
 | [Side by side](../models/side-by-side.sc) | 105 | 0 | 0 |
 | [Wide legs](../models/wide-legs.sc) | 37 | 0 | 0 |

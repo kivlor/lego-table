@@ -16,6 +16,13 @@ Solid ends,well wall,2,770,174,18
 Solid ends,side rail,2,770,50,18
 Solid ends,deck,2,770,290,18
 Solid ends,cleat,8,120,18,18
+Solid ends Kmart,panel,2,806,585,18
+Solid ends Kmart,brace,4,120,120,18
+Solid ends Kmart,well floor,1,770,218,18
+Solid ends Kmart,well wall,2,770,174,18
+Solid ends Kmart,side rail,2,770,50,18
+Solid ends Kmart,deck,2,770,258,18
+Solid ends Kmart,cleat,8,120,18,18
 L legs,end apron,2,852,174,18
 L legs,leg,4,411,150,18
 L legs,return,4,411,90,18
